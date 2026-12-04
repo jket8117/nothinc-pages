@@ -115,10 +115,10 @@
     <h3>3. 모든 게임에 공통인 것</h3>
     <ul>
       <li>이름·이메일·전화번호·주소·생년월일을 묻지 않고 받지도 않습니다.</li>
-      <li>광고를 넣지 않으며 광고 식별자(IDFA)를 읽지 않습니다. 앱 추적 권한을 요청하지 않습니다.</li>
+      <li>광고가 들어가는 게임과 들어가지 않는 게임이 있습니다. 어느 쪽인지는 아래 게임별 항목에 적었습니다. 광고가 없는 게임은 광고 식별자(IDFA)를 읽지 않고 앱 추적 권한도 요청하지 않습니다.</li>
       <li>위치 정보, 연락처, 사진, 마이크, 카메라에 접근하지 않습니다.</li>
       <li>진행 상황과 소리·진동 같은 설정은 기기 안에 저장됩니다. 앱을 지우면 함께 사라집니다.</li>
-      <li>개인정보를 판매하거나 광고·마케팅 목적으로 제3자에게 넘기지 않습니다.</li>
+      <li>개발자가 개인정보를 팔지 않습니다. 다만 광고가 들어가는 게임에서는 광고 회사가 보여줄 광고를 고르기 위해 기기 식별자 같은 것을 받습니다. 무엇이 넘어가는지는 그 게임의 <strong>광고 회사가 받는 것</strong> 항목에 적었습니다.</li>
     </ul>
 
     <h3>
@@ -126,6 +126,7 @@
       <span class="bundle">com.nothinc.memorywood</span>
     </h3>
     <ul>
+      <li>광고가 없습니다. 광고 식별자(IDFA)를 읽지 않고 앱 추적 권한도 묻지 않습니다.</li>
       <li>로그인이 없습니다. 진행 상황을 외부로 보내지 않습니다.</li>
       <li>알림은 기기가 직접 예약합니다. 서버를 거치지 않으며 설정에서 언제든 끌 수 있습니다.</li>
       <li>후원 결제는 구글 플레이가 처리하며, 개발자는 결제 수단 정보를 받지 않습니다.</li>
@@ -141,13 +142,23 @@
       <li><strong>점수와 나라 코드</strong> — 판이 끝나면 점수와 표시 이름, 그리고 국기를 고르기 위한 두 글자 나라 코드를 Unity 서버로 보냅니다. 나라 코드는 기기의 언어 설정에서 짐작한 값이며 위치 정보를 받아오지 않습니다.</li>
       <li><strong>공개 범위</strong> — 위 세 가지는 게임 안 랭킹 창에서 누구나 볼 수 있습니다. 그 밖의 정보는 공개되지 않습니다.</li>
       <li><strong>목적</strong> — 랭킹을 보여주는 것 외의 목적으로는 쓰지 않습니다. 분석이나 광고에 쓰지 않습니다.</li>
+      <li><strong>광고</strong> — 화면 아래에 배너 광고가 늘 떠 있고, 스킬을 다시 채울 때 보상형 광고를 보실 수 있습니다. 광고는 <strong>Unity LevelPlay</strong> 가 중개하고 <strong>Google AdMob</strong> 이 내보냅니다.</li>
+      <li><strong>추적 허용 요청 (iOS)</strong> — 앱을 처음 켤 때 추적을 허용할지 여쭙습니다. <strong>허용하시면</strong> 기기의 광고 식별자(IDFA)가 광고 회사로 넘어가 맞춤 광고에 쓰입니다. <strong>거절하시면</strong> IDFA 를 읽지 않고, 맞춤이 아닌 광고가 대신 나옵니다. 게임은 똑같이 하실 수 있습니다. 이 선택은 iOS 설정 &gt; 개인정보 보호 및 보안 &gt; 추적 에서 언제든 바꾸실 수 있습니다.</li>
+      <li><strong>광고 회사가 받는 것</strong> — 기기 종류와 OS 버전, 접속한 IP 주소에서 짐작한 대략적인 지역, 광고를 보고 누른 기록, 그리고 추적을 허용하신 경우에는 IDFA 입니다. 이름·메일·전화번호는 넘어가지 않습니다. 랭킹에 쓰는 플레이어 ID·표시 이름·점수도 광고 회사로 가지 않습니다.</li>
     </ul>
 
     <h3>4. 맡기는 곳과 국외 이전</h3>
     <ul>
       <li>랭킹 기능은 <strong>Unity Technologies</strong> 의 Unity Gaming Services 를 이용합니다. 위에 적은 플레이어 ID·표시 이름·점수·나라 코드가 Unity 의 서버에 저장되며, 서버는 한국·일본 밖에 있을 수 있습니다. 즉 국외로 이전됩니다.</li>
       <li>표시 이름의 출처인 Game Center 는 <strong>Apple Inc.</strong> 가 운영합니다. 개발자는 Game Center 로부터 별명만 받으며, 애플 계정이나 실명은 받지 않습니다.</li>
-      <li>두 회사는 각자의 처리방침에 따라 정보를 다룹니다. 개발자는 이들에게 처리를 맡기는 것 외에 다른 제3자에게 정보를 제공하지 않습니다.</li>
+      <li>왁뿌볼의 광고는 <strong>Unity Technologies</strong> 의 LevelPlay 가 중개하고 <strong>Google LLC</strong> 의 AdMob 이 내보냅니다. 위 <strong>광고 회사가 받는 것</strong> 에 적은 정보가 이 두 회사의 서버로 보내지며, 그 서버는 한국·일본 밖에 있을 수 있습니다. 즉 국외로 이전됩니다.</li>
+      <li>위 회사들은 각자의 처리방침에 따라 정보를 다룹니다. 개발자는 이들에게 처리를 맡기는 것 외에 다른 제3자에게 정보를 제공하지 않습니다. 각 사의 방침은 아래에서 보실 수 있습니다.
+        <ul>
+          <li>Unity Technologies — <a href="https://unity.com/legal/privacy-policy">unity.com/legal/privacy-policy</a></li>
+          <li>Google LLC — <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+          <li>Apple Inc. — <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
+        </ul>
+      </li>
     </ul>
 
     <h3>5. 얼마나 보관하는가</h3>
@@ -168,6 +179,7 @@
     <h3>7. 아동</h3>
     <ul>
       <li>이 게임들은 아동을 대상으로 만들어지지 않았으며, 나이를 묻지 않습니다. 아동의 정보를 일부러 수집하지 않습니다. 보호자께서 아동의 정보가 랭킹에 올라간 것을 발견하시면 아래 주소로 알려주시면 지웁니다.</li>
+      <li>광고도 같은 이유로 아동 대상으로 설정하지 않았습니다. 광고 회사에 이 게임을 아동 대상 앱으로 신고하지 않았습니다.</li>
     </ul>
 
     <h3>8. 이 방침이 바뀔 때</h3>
@@ -197,10 +209,10 @@
     <h3>3. True of every game</h3>
     <ul>
       <li>Your name, email, phone number, address and date of birth are never asked for or received.</li>
-      <li>There is no advertising, and the advertising identifier (IDFA) is not read. No app tracking permission is requested.</li>
+      <li>Some games carry advertising and some do not; which is which is stated in each game's section below. Games without advertising do not read the advertising identifier (IDFA) and do not request app tracking permission.</li>
       <li>Location, contacts, photos, microphone and camera are not accessed.</li>
       <li>Your progress and your settings, such as sound and vibration, are stored on your device. Deleting the app removes them.</li>
-      <li>Personal data is never sold, and never passed to third parties for advertising or marketing.</li>
+      <li>The developer does not sell personal data. In games that do carry advertising, however, the ad companies receive device identifiers and the like in order to choose which ad to show. What is passed on is set out in that game's <strong>What the ad companies receive</strong> entry.</li>
     </ul>
 
     <h3>
@@ -208,6 +220,7 @@
       <span class="bundle">com.nothinc.memorywood</span>
     </h3>
     <ul>
+      <li>There is no advertising. The advertising identifier (IDFA) is not read and app tracking permission is not requested.</li>
       <li>There is no sign-in. Your progress is never sent anywhere.</li>
       <li>Notifications are scheduled by your device alone. No server is involved and you can turn them off in Settings at any time.</li>
       <li>Support payments are handled by Google Play; the developer never receives your payment details.</li>
@@ -223,13 +236,23 @@
       <li><strong>Score and country code</strong> — when a round ends, your score, that display name, and a two-letter country code used only to pick a flag are sent to Unity's servers. The code is guessed from your device's language setting; no location data is read.</li>
       <li><strong>What is public</strong> — those three items are visible to anyone in the game's ranking window. Nothing else is made public.</li>
       <li><strong>Purpose</strong> — they are used only to show the leaderboard, never for analytics or advertising.</li>
+      <li><strong>Advertising</strong> — a banner sits at the bottom of the screen, and a rewarded ad can be watched to refill a skill. Ads are mediated by <strong>Unity LevelPlay</strong> and served by <strong>Google AdMob</strong>.</li>
+      <li><strong>Tracking request (iOS)</strong> — the first time you open the app you are asked whether to allow tracking. <strong>If you allow it</strong>, your device's advertising identifier (IDFA) is passed to the ad companies and used for personalised ads. <strong>If you decline</strong>, the IDFA is not read and you are shown non-personalised ads instead; the game plays exactly the same. You can change this at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+      <li><strong>What the ad companies receive</strong> — device model and OS version, an approximate region guessed from your IP address, a record of which ads were shown and tapped, and the IDFA if you allowed tracking. Your name, email and phone number are never passed on, and neither is the player ID, display name or score used for the leaderboard.</li>
     </ul>
 
     <h3>4. Processors and transfers abroad</h3>
     <ul>
       <li>The leaderboard uses Unity Gaming Services from <strong>Unity Technologies</strong>. The player ID, display name, score and country code described above are stored on Unity's servers, which may be located outside Korea and Japan. This means the data is transferred abroad.</li>
       <li>Game Center, the source of the display name, is operated by <strong>Apple Inc.</strong> The developer receives only the nickname, never your Apple account or legal name.</li>
-      <li>Both companies handle the data under their own privacy policies. Apart from entrusting processing to them, the developer provides the data to no other third party.</li>
+      <li>Advertising in WaxBall is mediated by LevelPlay from <strong>Unity Technologies</strong> and served by AdMob from <strong>Google LLC</strong>. The data listed under <strong>What the ad companies receive</strong> above is sent to those two companies' servers, which may be located outside Korea and Japan. This means the data is transferred abroad.</li>
+      <li>The companies above handle the data under their own privacy policies. Apart from entrusting processing to them, the developer provides the data to no other third party. Their policies can be read here:
+        <ul>
+          <li>Unity Technologies — <a href="https://unity.com/legal/privacy-policy">unity.com/legal/privacy-policy</a></li>
+          <li>Google LLC — <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+          <li>Apple Inc. — <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
+        </ul>
+      </li>
     </ul>
 
     <h3>5. How long it is kept</h3>
@@ -250,6 +273,7 @@
     <h3>7. Children</h3>
     <ul>
       <li>These games are not directed at children and do not ask your age. Children's data is not knowingly collected. If a guardian finds a child's information on the leaderboard, write to the address below and it will be removed.</li>
+      <li>For the same reason the advertising is not configured as child-directed; the games are not declared to the ad companies as apps for children.</li>
     </ul>
 
     <h3>8. When this policy changes</h3>
@@ -279,10 +303,10 @@
     <h3>3. すべてのゲームに共通すること</h3>
     <ul>
       <li>氏名・メールアドレス・電話番号・住所・生年月日を尋ねることも受け取ることもありません。</li>
-      <li>広告は入れておらず、広告識別子（IDFA）も読み取りません。アプリトラッキングの許可を求めることもありません。</li>
+      <li>広告が入るゲームと入らないゲームがあります。どちらであるかは下記のゲームごとの項目に記載しています。広告のないゲームでは広告識別子（IDFA）を読み取らず、アプリトラッキングの許可を求めることもありません。</li>
       <li>位置情報・連絡先・写真・マイク・カメラにアクセスしません。</li>
       <li>進行状況と音・振動などの設定は端末内に保存されます。アプリを削除すると一緒に消えます。</li>
-      <li>個人情報を販売することはなく、広告・マーケティング目的で第三者に渡すこともありません。</li>
+      <li>開発者が個人情報を販売することはありません。ただし広告が入るゲームでは、表示する広告を選ぶために広告会社が端末識別子などを受け取ります。何が渡るかは、そのゲームの<strong>広告会社が受け取るもの</strong>の項目に記載しています。</li>
     </ul>
 
     <h3>
@@ -290,6 +314,7 @@
       <span class="bundle">com.nothinc.memorywood</span>
     </h3>
     <ul>
+      <li>広告はありません。広告識別子（IDFA）を読み取らず、アプリトラッキングの許可を求めることもありません。</li>
       <li>ログインはありません。進行状況を外部に送信することもありません。</li>
       <li>通知は端末自身が予約します。サーバーは介さず、設定でいつでもオフにできます。</li>
       <li>支援の決済は Google Play が処理し、開発者が決済手段の情報を受け取ることはありません。</li>
@@ -305,13 +330,23 @@
       <li><strong>スコアと国コード</strong> — ゲーム終了時に、スコアとその表示名、そして国旗を選ぶためだけの二文字の国コードを Unity のサーバーへ送信します。国コードは端末の言語設定から推定した値で、位置情報は取得しません。</li>
       <li><strong>公開される範囲</strong> — 上記三点はゲーム内のランキング画面で誰でも見ることができます。それ以外の情報が公開されることはありません。</li>
       <li><strong>利用目的</strong> — ランキングの表示以外の目的には利用しません。分析や広告には使いません。</li>
+      <li><strong>広告</strong> — 画面下部に常時バナー広告が表示され、スキルの補充時にリワード広告をご覧いただけます。広告は <strong>Unity LevelPlay</strong> が仲介し、<strong>Google AdMob</strong> が配信します。</li>
+      <li><strong>トラッキング許可のお願い（iOS）</strong> — 初回起動時に、トラッキングを許可するかどうかをお尋ねします。<strong>許可された場合</strong>、端末の広告識別子（IDFA）が広告会社に渡り、パーソナライズ広告に利用されます。<strong>拒否された場合</strong>、IDFA は読み取らず、パーソナライズされていない広告が表示されます。ゲームの遊び方は変わりません。この選択は iOS の設定 &gt; プライバシーとセキュリティ &gt; トラッキング でいつでも変更できます。</li>
+      <li><strong>広告会社が受け取るもの</strong> — 端末の機種と OS のバージョン、IP アドレスから推定されるおおまかな地域、広告の表示とタップの記録、そしてトラッキングを許可された場合は IDFA です。氏名・メールアドレス・電話番号が渡ることはありません。ランキングに使うプレイヤー ID・表示名・スコアも広告会社には渡りません。</li>
     </ul>
 
     <h3>4. 委託先と外国への移転</h3>
     <ul>
       <li>ランキング機能は <strong>Unity Technologies</strong> の Unity Gaming Services を利用しています。上記のプレイヤー ID・表示名・スコア・国コードは Unity のサーバーに保存され、そのサーバーは日本国外にある場合があります。すなわち外国への移転が生じます。</li>
       <li>表示名の取得元である Game Center は <strong>Apple Inc.</strong> が運営しています。開発者が受け取るのはニックネームのみで、Apple アカウントや実名を受け取ることはありません。</li>
-      <li>両社はそれぞれのプライバシーポリシーに従って情報を取り扱います。開発者はこの両社への委託以外に、第三者へ情報を提供しません。</li>
+      <li>ワックスボールの広告は <strong>Unity Technologies</strong> の LevelPlay が仲介し、<strong>Google LLC</strong> の AdMob が配信します。上記の<strong>広告会社が受け取るもの</strong>に記載した情報がこの二社のサーバーへ送信され、そのサーバーは日本国外にある場合があります。すなわち外国への移転が生じます。</li>
+      <li>上記の各社はそれぞれのプライバシーポリシーに従って情報を取り扱います。開発者はこれらの委託先以外に、第三者へ情報を提供しません。各社の方針は以下でご確認いただけます。
+        <ul>
+          <li>Unity Technologies — <a href="https://unity.com/legal/privacy-policy">unity.com/legal/privacy-policy</a></li>
+          <li>Google LLC — <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+          <li>Apple Inc. — <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
+        </ul>
+      </li>
     </ul>
 
     <h3>5. 保有期間</h3>
@@ -332,6 +367,7 @@
     <h3>7. お子様について</h3>
     <ul>
       <li>これらのゲームはお子様を対象として制作されておらず、年齢を尋ねることもありません。お子様の情報を意図して取得することはありません。保護者の方がお子様の情報がランキングに掲載されていることに気づかれた場合は、下記の連絡先までお知らせいただければ削除します。</li>
+      <li>広告についても同じ理由から、お子様向けとしての設定は行っていません。広告会社に対して本ゲームをお子様向けアプリとして申告してはいません。</li>
     </ul>
 
     <h3>8. 本方針の変更</h3>
